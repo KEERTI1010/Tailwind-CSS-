@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Tailwind CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <ul class = "bg-black text-white m-0 flex" >
+        <li class="flex" ><a class="p-3 hover:bg-purple-300" href="#contact" >Contact</a></li>
+        <li class="flex"><a class="p-3 hover:bg-purple-300" href="#about">About</a></li>
+        <li class="flex"><a class="p-3 hover:bg-purple-300" href="#news">News</a></li>
+        <li class="flex"><a class="p-3 hover:bg-purple-300" href="#home">Home</a></li>
+        <!-- here flex utility is used to make the list items appear in a row instead of a column.But also to make them flex we have to write classflex for each line , to avoid that we have another methode i.e writing class flex for the parent ul tag.-->
+        <!-- by writing flex [&>*]:flex at ul class other that writing flex for each line-->
+    </ul>   
+       
+</body>
+</html>
