@@ -1,0 +1,47 @@
+<!-- Transition - time duration -->
+<!-- Transform - changing shapes , sizes -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Transition and Transforms</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <button  class="bg-blue-500  p-2 m-10 text-white rounded hover:bg-blue-900"> 
+        button 1 (H)
+    </button>
+    <button  class="bg-red-500  p-2 m-10 text-white rounded hover:bg-blue-900
+     transition duration-1000"> 
+        button 2 (TD)
+    </button>
+    <button  class="bg-pink-500  p-2 m-10 text-white rounded hover:opacity-5
+     transition duration-1000"> 
+         button 3 (TDO)
+    </button>
+    <!-- so when we and transition duration and there opacity at hover it act slowly acc to that adjusted time -->
+     
+    <button  class="bg-green-500  p-2 m-10 text-white rounded 
+    hover:rotate-180 transition-transform duration -1000"> 
+         button 4 (rotate)
+    </button>
+    <!-- by this transition-transformation duration we can rotate the buttons by adding time -->
+
+    <button  class="bg-yellow-500  p-2 m-10 text-white rounded 
+    hover:scale-180 transition-transform duration -1000"> 
+         button 5 (scale)
+    </button>
+
+    <button  class="bg-purple-500  p-2 m-10 text-white rounded 
+    hover:scale-x-180 transition-transform duration -1000"> 
+         button 5 (s-x-axis)
+    </button>
+
+     <button  class="bg-orange-500  p-2 m-10 text-white rounded 
+    hover:scale-y-180 transition-transform duration -1000"> 
+         button 5 (s-y-axis)
+    </button>
+
+    <!-- like this we can also do for images -->
+
+</html>
