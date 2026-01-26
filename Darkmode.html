@@ -1,0 +1,65 @@
+<!--<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <title>Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+
+     dark:bg,text...we can set diff clr for dark and light mode
+     by using Operating System  
+    <div class="dark:bg-purple-100"> 
+        <h1 class=" text-7xl dark:text-pink-200 dark:bg-pink-600">
+            Dark Mode test 
+        </h1>
+        <p class="text-4xl dark:text-pink-300"> 
+            Code step By step
+        </p>
+        <div class="flex m-20  border border-red-200">
+            <div class="bg-blue-600 dark:bg-pink-300 size-15">
+
+            </div>
+            <p class="text-2xl dark:text-pink-300 m-2 p-">
+                Box with dark mode
+            </p>
+        </div>
+    </div>-->
+
+
+    <!-- By using Button  --> <!--  NOPEEEEEEEEEEEEEEEEEEE  -->
+    <!-- now firstly we have to add class="dark/light" in DOCTYOPE at 2nd line this works only on npm Methode not by CDN Methode -->
+
+    <!DOCTYPE html>
+<html lang="en" class="light"> 
+<head>
+    <title>Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+         function changeMode(){
+        alert("mode");
+    }
+    </script>
+</head>
+<body>
+    <button class="border border-slate-800 m-5 p-3 bg-pink-200 text-pink-700 hover:bg-pink-600 hover:text-pink-200"
+     onclick="changeMode()"
+     >Apply Dark Mode</button>
+    <div class="dark:bg-purple-100"> 
+        <h1 class=" text-7xl dark:text-pink-200 dark:bg-pink-600">
+            Dark Mode test 
+        </h1>
+        <p class="text-4xl dark:text-pink-300"> 
+            Code step By step
+        </p>
+        <div class="flex m-20  border border-pink-700">
+            <div class="bg-blue-600 dark:bg-pink-600 size-15">
+
+            </div>
+            <p class="text-2xl dark:text-pink-300 m-2 p-">
+                Box with dark mode
+            </p>
+        </div>
+    </div>
+    <!-- so guys this will works i.e is button system works only if we use nmp system -->
+</body>
+</html>
